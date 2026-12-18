@@ -113,7 +113,7 @@
 const R=document.documentElement,V=[...document.querySelectorAll('.view')];
 const lang=l=>{R.lang=l;R.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}};
 const go=()=>{let e=document.getElementById(location.hash.slice(1)),v=e&&e.closest('.view');if(!v)e=v=V[0];V.forEach(x=>x.hidden=x!==v);e===v?scrollTo(0,0):e.scrollIntoView()};
-let s;try{s=localStorage.getItem('lang')}catch(e){}if(s==='en')lang('en');
+let s=new URLSearchParams(location.search).get('lang');if(s!=='en'&&s!=='ar')try{s=localStorage.getItem('lang')}catch(e){}if(s==='en'||s==='ar')lang(s);
 document.getElementById('lang').onclick=()=>lang(R.lang==='ar'?'en':'ar');
 addEventListener('hashchange',go);go();
 }</script></body></html>
