@@ -53,3 +53,14 @@ footer{background:#071527;padding:34px var(--side);display:flex;flex-wrap:wrap;j
 .app,.two,.mhero,.feats{grid-template-columns:1fr}.duo{height:390px;padding-top:0}.mhero>div:first-child{padding-bottom:0}.mhero .phone{width:270px;height:430px}.feats{gap:56px}.feats .phone{height:400px;border-bottom:0;border-radius:38px 38px 0 0}}
 @media(prefers-reduced-motion:reduce){.boat{animation:none}}
 .news{background:var(--deep)}.news h2{margin-bottom:6px}.news>p{color:var(--soft)}.news ul{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px;max-width:1000px}.news li{position:relative;padding-inline-start:22px;color:#d7e3ec;line-height:1.6}.news li:before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--coral)}@media(max-width:760px){.news ul{grid-template-columns:1fr}}
+
+/* audit fixes 2026-12-22 */
+.sky,.glow,.sea,.wave,.boat{pointer-events:none}
+.star{z-index:3}
+.skip{position:absolute;top:-60px;inset-inline-start:16px;z-index:20;background:var(--sand);color:var(--ink);padding:10px 18px;border-radius:0 0 12px 12px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:0}
+.brand,.mail{min-height:44px;display:inline-flex;align-items:center}
+.txt,nav a,footer nav a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.feat-t{font-size:25px}
+@media(max-width:760px){.boat{inset-inline-end:4vw;max-width:90vw}.star{z-index:3}
+.feats .phone{height:auto;border-bottom:7px solid #060f1c;border-radius:38px}}
